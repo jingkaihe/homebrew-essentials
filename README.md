@@ -14,6 +14,7 @@ brew install waitrose
 brew install icloud
 brew install google-workspace-mcp
 brew install thirdspace
+brew install spotplay
 ```
 
 Or install directly:
@@ -24,6 +25,7 @@ brew install jingkaihe/essentials/waitrose
 brew install jingkaihe/essentials/icloud
 brew install jingkaihe/essentials/google-workspace-mcp
 brew install jingkaihe/essentials/thirdspace
+brew install jingkaihe/essentials/spotplay
 ```
 
 ## Available Formulas
@@ -89,13 +91,26 @@ Unofficial CLI and TUI for browsing and booking Third Space gym classes.
   thirdspace classes
   ```
 
+### spotplay
+
+Control Spotify playback, library, and playlists from the terminal.
+
+- **Repository**: https://github.com/jingkaihe/spotplay
+- **Usage**:
+  ```bash
+  spotplay --help
+  spotplay version
+  spotplay auth
+  spotplay search 'Daft Punk'
+  ```
+
 ## Updating
 
 To update to the latest versions:
 
 ```bash
 brew update
-brew upgrade matchlock waitrose icloud google-workspace-mcp thirdspace
+brew upgrade matchlock waitrose icloud google-workspace-mcp thirdspace spotplay
 ```
 
 ## About
