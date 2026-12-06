@@ -4,21 +4,21 @@ class Spotplay < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jingkaihe/spotplay/releases/download/v0.3.0/spotplay_0.3.0_darwin_arm64.tar.gz"
-      sha256 "0c1353b8b7bb1d2836a248158a3d324f400762851a1d2855e8e197ebdc02653c"
+      url "https://github.com/jingkaihe/spotplay/releases/download/v0.4.0/spotplay_0.4.0_darwin_arm64.tar.gz"
+      sha256 "85bc75dadc3d5d8602227e5b3bc528cd4f04845181beef9045cd19a52b8cfba1"
     else
-      url "https://github.com/jingkaihe/spotplay/releases/download/v0.3.0/spotplay_0.3.0_darwin_amd64.tar.gz"
-      sha256 "28e140aab17f518ec73f6895c22c7121fe7ae7aceb6127b81f312435139992ea"
+      url "https://github.com/jingkaihe/spotplay/releases/download/v0.4.0/spotplay_0.4.0_darwin_amd64.tar.gz"
+      sha256 "318913aada9cc158adf1253497b91c7d982f201c65bd161f68973f4e106dafb4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jingkaihe/spotplay/releases/download/v0.3.0/spotplay_0.3.0_linux_arm64.tar.gz"
-      sha256 "8401a7a8110fb6dad5292f08764f39c25645c346b0bdcb705c6b711b33bba25a"
+      url "https://github.com/jingkaihe/spotplay/releases/download/v0.4.0/spotplay_0.4.0_linux_arm64.tar.gz"
+      sha256 "26fa31d304689f2f963a2eb040ae0d44c9fa7550cb6b926248bd0713a51bc298"
     else
-      url "https://github.com/jingkaihe/spotplay/releases/download/v0.3.0/spotplay_0.3.0_linux_amd64.tar.gz"
-      sha256 "a98a88d14c2b3fe832914bc5b56484fd60835691386d465c6c3dde9a5513c454"
+      url "https://github.com/jingkaihe/spotplay/releases/download/v0.4.0/spotplay_0.4.0_linux_amd64.tar.gz"
+      sha256 "da7b4cd61fdfa7951f8587ebd0dffd6093872d916bca2d8d1039f46481874fa6"
     end
   end
 
