@@ -5,21 +5,21 @@ class Thirdspace < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jingkaihe/thirdspace/releases/download/v0.1.1/thirdspace_0.1.1_darwin_arm64.tar.gz"
-      sha256 "14c68aeded899daf66dd9a50441e2a451fabbf84816b9641bbc72323d1d879a1"
+      url "https://github.com/jingkaihe/thirdspace/releases/download/v0.1.2/thirdspace_0.1.2_darwin_arm64.tar.gz"
+      sha256 "a0cb9eb8bb8569bc95c40b5e784086cc195eaa0729d81d75630fe2a3b5e5053c"
     else
-      url "https://github.com/jingkaihe/thirdspace/releases/download/v0.1.1/thirdspace_0.1.1_darwin_amd64.tar.gz"
-      sha256 "0b3cde69c6a749b823c669c5e2b236aa539c529807d561320604f21d9e84b7c1"
+      url "https://github.com/jingkaihe/thirdspace/releases/download/v0.1.2/thirdspace_0.1.2_darwin_amd64.tar.gz"
+      sha256 "561a638f22e0c0cf0b1db592f8e5529fde614a5a84da5a9d63ff88f288eb00f4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jingkaihe/thirdspace/releases/download/v0.1.1/thirdspace_0.1.1_linux_arm64.tar.gz"
-      sha256 "c067a09999a8a04ca55da86a48b22a712c4e32749306ff16c7fa4f131fc61fbb"
+      url "https://github.com/jingkaihe/thirdspace/releases/download/v0.1.2/thirdspace_0.1.2_linux_arm64.tar.gz"
+      sha256 "8012f8f900288590065aa118f05c0f6166ebc957c12e59857ab4abe51fd41098"
     else
-      url "https://github.com/jingkaihe/thirdspace/releases/download/v0.1.1/thirdspace_0.1.1_linux_amd64.tar.gz"
-      sha256 "a502a26a931a7ca48b807a0086f1822279591c01e0f8d7787e40956e8dd24216"
+      url "https://github.com/jingkaihe/thirdspace/releases/download/v0.1.2/thirdspace_0.1.2_linux_amd64.tar.gz"
+      sha256 "8a7facad3d14aeb67d432c3ca0d210e6b679443882db5e607f485be6d957518e"
     end
   end
 
